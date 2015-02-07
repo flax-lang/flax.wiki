@@ -1,0 +1,1 @@
+Thanks for being interested in Flax! To get started, you probably want to [[Build the Flax Compiler|Building the Flax Compiler]]
